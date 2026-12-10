@@ -1,5 +1,9 @@
-# Welcome to GitHub Desktop!
+# GitHub Desktop tutorial
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-tutorial-24292F?logo=github&logoColor=white)
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+This repository was created by the built-in tutorial in GitHub Desktop, which teaches the basics: cloning a repository, making a change, committing it and pushing it to GitHub.
+
+## Project status
+
+This is a practice repository, so there is no project code here.
